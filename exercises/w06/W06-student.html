@@ -1268,8 +1268,8 @@ Final round (₪)                                           390     390     390<
 <p><span class="chip chip-done">Done when</span> <code>runs/run-1/</code> exists, <code>score.py --compare</code> shows two columns, <code>diff -r</code> shows one change, and <code>docs/tuning.md</code> is filled in. Your TA collects the class's scores by a show of hands: run 1, then run 2.</p>
 <p><strong>Run 2 worse than run 1?</strong> That is a result too. Write it down. It is the most useful thing a neighbour can hear.</p>
 <h2 id="part-5--what-the-loop-added-5-min-11501155">Part 5 · What the loop added (5 min, 11:50–11:55)</h2>
-<h3 id="watch-the-for-loop-test"><span class="chip chip-watch">Watch</span> The for-loop test</h3>
-<p>Your TA runs <code>grid.py</code> on the projector: a plain for loop, with no language model, that tries every plan it is given and keeps the cheapest round that the ground passes. Then the same loop, told about today's news:</p>
+<h3 id="watch-the-for-loop-test"><span class="chip chip-turn">Your turn</span> The for-loop test</h3>
+<p>In terminal 2, run <code>grid.py</code>: a plain for loop, with no language model, that tries every plan it is given and keeps the cheapest round that the ground passes. It uses none of your 12 runs and no AI credits. Copy the first command and wait: it takes about a minute. Then copy the second: the same loop, told about today's news.</p>
 <div class="sourceCode" id="cb18"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python grid.py</span>
 <span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python grid.py <span class="at">--card</span> <span class="st">&#39;{&quot;vans&quot;: 1, &quot;second_trip&quot;: true, &quot;bags&quot;: {&quot;Harbour&quot;: 20}}&#39;</span></span></code></pre></div>
 <p>Look at what each one picks, and find the line in <code>docs/</code> that it breaks. Then compare it with your agent's final round. A for loop counts faster than any agent. It cannot read Sam's notes. Your agent's value is in the words.</p>
